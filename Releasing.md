@@ -19,7 +19,7 @@ Remove "devel" from configure.ac's release name. For example `define(relstatus, 
 
 ```
     $ git commit . -m"Get ready for release $BASHDB_VERSION"
-    $ ./autogen.sh && make && make check`
+    $ ./autogen.sh && make && make check
 ```
 
 # Update ChangeLog:
