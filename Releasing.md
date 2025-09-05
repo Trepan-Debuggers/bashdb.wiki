@@ -9,8 +9,8 @@
 # Change version in `configure.ac`
 
 ```
-  export BASHDB_MAJOR=5.0   # adjust
-  export BASHDB_MINOR=1.1.1 # adjust
+  export BASHDB_MAJOR=5.2   # adjust
+  export BASHDB_MINOR=1.2.0 # adjust
   export BASHDB_VERSION=${BASHDB_MAJOR}-${BASHDB_MINOR} # adjust
 ```
 
